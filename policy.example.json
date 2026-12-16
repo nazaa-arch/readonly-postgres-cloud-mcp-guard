@@ -1,0 +1,15 @@
+{
+  "read_only": true,
+  "control_plane_isolation": true,
+  "block_local_secrets": true,
+  "redact_responses": true,
+  "hide_blocked_tools": true,
+  "allow_explain_analyze": false,
+  "max_sql_statements": 1,
+  "default_row_limit": 500,
+  "enforce_row_limit": true,
+  "allowed_sql_roots": ["SELECT", "WITH", "SHOW", "EXPLAIN", "VALUES"],
+  "allowed_cloud_tools": ["postgres_*", "pg_*", "aws_describe_*", "s3_list_*", "k8s_get_*"],
+  "blocked_cloud_tools": ["*_delete_*", "*_terminate_*", "*_destroy_*"],
+  "allowed_workspace_roots": []
+}

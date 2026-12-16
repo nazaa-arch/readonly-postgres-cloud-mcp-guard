@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "readonly-postgres-cloud-mcp-guard"
+version = "0.1.0"
+description = "Control-plane isolation MCP guardrail wrapper enforcing read-only Postgres/cloud access and blocking local secret leaks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Naza Firmansyah" }]
+dependencies = []
+
+[project.scripts]
+mcp-guard = "mcp_guard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mcp_guard*"]

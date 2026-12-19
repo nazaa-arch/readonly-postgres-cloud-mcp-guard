@@ -1,5 +1,7 @@
 # Read-Only Postgres & Cloud MCP Guardrail Wrapper (`readonly-postgres-cloud-mcp-guard`)
 
+[![CI](https://github.com/nazaa-arch/readonly-postgres-cloud-mcp-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/readonly-postgres-cloud-mcp-guard/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A lightweight, fail-closed **control-plane isolation** MCP guardrail wrapper for AI agents. It enforces strict read-only PostgreSQL access, isolates cloud/infrastructure MCP tools to read-only data/metadata planes, blocks local secret/configuration file leaks, and redacts credentials from outbound responses.
 
 ---
